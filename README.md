@@ -13,3 +13,7 @@
 $out = Join-Path $env:TEMP ('ft1477_' + [guid]::NewGuid().ToString('N'))
 python -B -X utf8 .\02_backtest\replay.py --data 'F:\aki\mlp_factor\data\source_data' --output $out
 ```
+
+## 选股结果解读
+
+2026 年 11 月 29 日用 RuleFit 检查了 FT 的选股依据，并在相同股票池、价格和费用规则下与 MLP 做了比较。[阅读结论与两页网页报告](reports/2026-11-29-rulefit/)
